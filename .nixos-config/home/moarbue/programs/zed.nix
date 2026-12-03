@@ -11,6 +11,7 @@
 
     # Installed by Zed on first start (needs network).
     extensions = [
+      "csv"
       "nix"
       "toml"
       "kanagawa-themes"
