@@ -83,6 +83,7 @@ binds {
     Mod+Return  { spawn "alacritty";                                    }
     Mod+W       { spawn "librewolf";                                    }
     Mod+E       { spawn "alacritty" "-e" "yazi";                        }
+    Mod+M       { spawn "thunderbird";                                  }
     Mod+Space   { spawn-sh "noctalia msg panel-toggle launcher";        }
     Mod+S       { spawn-sh "noctalia msg panel-toggle control-center";  }
     Mod+Q       { spawn-sh "noctalia msg panel-toggle session";         }

@@ -31,7 +31,7 @@ in
         "Utility"
         "FileManager"
       ];
-      mimeType = [ 
+      mimeType = [
         "inode/directory"
         "inode/mount-point"
       ];
@@ -68,6 +68,7 @@ in
         "audio/mp4"
       ]
       // assign "org.kde.ghostwriter.desktop" [ "text/markdown" ]
+      // assign "thunderbird.desktop" [ "x-scheme-handler/mailto" ]
       // assign "vim-alacritty.desktop" [
         "text/plain"
         "application/json"

@@ -14,6 +14,7 @@
     ./programs/opencode.nix
     ./programs/shell.nix
     ./programs/ssh.nix
+    ./programs/thunderbird.nix
     ./programs/viewers.nix
     ./programs/vim.nix
     ./programs/yazi.nix
