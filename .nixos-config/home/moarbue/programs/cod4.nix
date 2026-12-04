@@ -34,7 +34,7 @@ in
     name = "Call of Duty 4: Multiplayer";
     genericName = "Game";
     exec = "cod4";
-    icon = "applications-games";
+    icon = "${./../assets/cod4.png}";
     categories = [ "Game" ];
     terminal = false;
   };
