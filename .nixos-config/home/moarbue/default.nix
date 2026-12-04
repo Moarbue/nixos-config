@@ -49,6 +49,7 @@
       kicad
       tio
       pdfarranger
+      android-tools
     ];
   };
 
