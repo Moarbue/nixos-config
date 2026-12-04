@@ -89,13 +89,42 @@
     alsa.support32Bit = true;
     pulse.enable = true;
   };
+
+  services.pipewire.wireplumber.extraConfig = {
+    "51-bluez" = {
+      "monitor.bluez.properties" = {
+        "bluez5.enable-sbc-xq" = true;
+        "bluez5.codecs" = [
+          "aac"
+          "sbc_xq"
+          "sbc"
+        ];
+      };
+
+      # On connect, WirePlumber explicitly connects A2DP, not only HFP.
+      "monitor.bluez.rules" = [
+        {
+          matches = [ { "device.name" = "~bluez_card.*"; } ];
+          actions."update-props" = {
+            "bluez5.auto-connect" = [
+              "a2dp_sink"
+              "hfp_hf"
+            ];
+          };
+        }
+      ];
+    };
+
+    # Never auto-switch to the phone-call profile when an app opens the mic.
+    "99-no-headset-autoswitch"."wireplumber.settings"."bluetooth.autoswitch-to-headset-profile" = false;
+  };
+
   security.rtkit.enable = true;
 
   hardware.bluetooth = {
     enable = true;
     powerOnBoot = false;
   };
-  services.blueman.enable = true;
 
   services.udisks2.enable = true; # used by udiskie (home-manager)
 
