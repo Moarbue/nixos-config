@@ -12,5 +12,7 @@
     }
   '';
 
+  my.cod4.gameDir = "/data/games/Call of Duty 4";
+
   programs.noctalia.settings.bar.main.margin_ends = 180;
 }

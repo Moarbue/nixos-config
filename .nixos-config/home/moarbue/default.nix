@@ -8,6 +8,7 @@
     ./niri.nix
     ./programs/alacritty.nix
     ./programs/backup.nix
+    ./programs/cod4.nix
     ./programs/git.nix
     ./programs/librewolf.nix
     ./programs/noctalia.nix

@@ -45,5 +45,11 @@
         description = "Raw KDL `output \"…\" { … }` blocks for this machine.";
       };
     };
+
+    cod4.gameDir = lib.mkOption {
+      type = lib.types.str;
+      default = "${config.home.homeDirectory}/games/Call of Duty 4";
+      description = "Directory of the pinned CoD4 1.7 install (contains iw3mp.exe).";
+    };
   };
 }
