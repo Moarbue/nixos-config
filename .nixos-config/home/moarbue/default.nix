@@ -13,6 +13,7 @@
     ./programs/librewolf.nix
     ./programs/noctalia.nix
     ./programs/opencode.nix
+    ./programs/plecs.nix
     ./programs/shell.nix
     ./programs/ssh.nix
     ./programs/thunderbird.nix
