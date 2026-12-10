@@ -50,6 +50,10 @@ let
             numlock
         }
 
+        mouse {
+            accel-profile "flat"
+        }
+
         ${pointerDevices}
     }
 
