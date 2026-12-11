@@ -63,4 +63,6 @@
     notify = true;
     tray = "auto";
   };
+
+  services.easyeffects.enable = true;
 }

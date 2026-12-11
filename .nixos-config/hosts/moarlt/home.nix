@@ -20,4 +20,13 @@
     bar.main.margin_ends = 40;
     idle.behavior.lock.enabled = true;
   };
+
+  # Speaker preset by sebastianromero (MIT), a fork of
+  # sebastian-de/easyeffects-thinkpad-unsuck (MIT).
+  # Copied to ./easyeffects/ together with its license.
+  services.easyeffects = {
+    enable = true;
+    preset = "thinkpad";
+    extraPresets.thinkpad = builtins.fromJSON (builtins.readFile ./easyeffects/thinkpad.json);
+  };
 }

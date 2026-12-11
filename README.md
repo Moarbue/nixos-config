@@ -62,3 +62,10 @@ New project from a template: `nix flake init -t self#c-cpp`.
 ## Use of AI
 
 AI was heavily used to write the code and docs.
+
+## Credits
+
+- EasyEffects speaker preset in `.nixos-config/hosts/moarlt/easyeffects/`:
+  [sebastianromero/easyeffects-thinkpad](https://github.com/sebastianromero/easyeffects-thinkpad) (MIT),
+  a fork of [sebastian-de/easyeffects-thinkpad-unsuck](https://github.com/sebastian-de/easyeffects-thinkpad-unsuck) (MIT).
+  Copied unmodified together with its license.
