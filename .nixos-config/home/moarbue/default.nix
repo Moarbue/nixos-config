@@ -52,6 +52,7 @@
       tio
       pdfarranger
       android-tools
+      gimp
     ];
   };
 
