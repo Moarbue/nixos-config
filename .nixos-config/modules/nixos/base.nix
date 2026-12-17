@@ -49,6 +49,8 @@
 
   # ── Locale / keyboard ──────────────────────────────────────────────
   time.timeZone = "Europe/Rome";
+  time.hardwareClockInLocalTime = false;
+  services.timesyncd.enable = true;
 
   i18n = {
     defaultLocale = "en_US.UTF-8";
